@@ -44,4 +44,3 @@ vercel --version
 
 - Homebrew installed `python@3.14` while installing Ollama and relinked generic `python3` executables under `/opt/homebrew/bin`; Homebrew backed up overwritten files under `~/Library/Caches/Homebrew/Backup`.
 - The old `boltai@1` cask is disabled, but the current `boltai` cask installed successfully.
-
