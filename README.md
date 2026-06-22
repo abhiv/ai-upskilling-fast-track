@@ -31,20 +31,20 @@ This folder may be worked on by several parties: Abhi, Codex, Claude CoWork, Cla
 
 - The day files and `README.md` are the source of truth for the bootcamp plan.
 - `labs/` is the source of truth for actual work produced during the week.
-- Avoid assistant-owned planning folders unless Abhi explicitly asks for them.
+- Avoid assistant-owned planning folders unless Abhi explicitly asks for them. No `codex/`, `cowork/`, or `shared/` folders are needed for now.
 - Before making a substantial edit, check git status and read the files you will touch.
-- Commit coherent chunks of work so the history shows who changed what and why.
+- Commit coherent chunks of work so the history shows what changed and why.
 
-Local git is the coordination layer. Each contributor can make commits with their own author identity:
+Git/GitHub is the coordination layer. Commits can all use Abhi's git identity, with the tool or person named in the commit message:
 
 ```bash
-git commit --author="Abhi <abhi@local>" -m "..."
-git commit --author="Codex <codex@local>" -m "..."
-git commit --author="Claude CoWork <cowork@local>" -m "..."
-git commit --author="Claude Code <claude-code@local>" -m "..."
+git commit -m "Abhi: add Day 1 reflection"
+git commit -m "Codex: fill routing cheat sheet"
+git commit -m "Claude: refine model bakeoff prompt"
+git commit -m "Claude Code: scaffold narrow agent lab"
 ```
 
-This does not create separate operating-system users or permissions; it records contribution identity in git history. Abhi remains the coordinator and decides what gets committed.
+When published to GitHub, the repository can be shared with anyone who wants to follow or reuse the fast-track. Abhi remains the coordinator and decides what gets committed.
 
 ---
 
