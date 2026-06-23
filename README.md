@@ -1,10 +1,12 @@
 # AI Upskilling Fast Track — 7-Day Engineer's Cut
 
-**Mon 22 Jun → Sun 28 Jun 2026 · ~8 hrs/day · one focused week.**
+**~56-hour accelerator · 7 days × 8 hrs/day · best-effort mode (not calendar-locked).**
 
 The goal isn't to "become an AI generalist" — by background you already are one. The goal of this week is narrower and sharper: **learn every tool in the Outskill roadmap hands-on, skip what you already own, go deep on what's genuinely new, and end the week informed enough to decide what to build for real later.** This is pure learning. A week from now you make those calls from having *touched* everything — not from reading.
 
-This is the self-paced, bullet-train version of Outskill's 14-day Accelerator (which is ~10 hrs/weekend for a non-technical cohort). At 8 focused hrs/day for an engineer who can skip half their curriculum, one week covers it. **7 days, then done.**
+This is the self-paced, bullet-train version of Outskill's 14-day Accelerator (which is ~10 hrs/weekend for a non-technical cohort). At 8 focused hrs/day for an engineer who can skip half their curriculum, one week covers it — **technically a ~56-hour accelerator: "7 days" only holds if you run a consistent 8 hours a day.**
+
+In practice this runs in **best-effort mode**, not on a fixed calendar. Real days slip — a Claude limit hit mid-task (so Codex + CoWork both assist), a solid 6-hour day, or a day that becomes a 100GB desktop cleanup (itself a real dev win). So **"Day N" is a milestone you finish when you finish it, not a date.** Done when the ~56 hours of learning are done, not when a particular week ends.
 
 ## Operating ethos: learn it to give it away
 
@@ -15,11 +17,17 @@ Malcolm (Hunyuan Tai Chi): *"Abhi, you only learn Tai Chi to give it away."* Tha
 
 So each day ends with two things: a **shareable artifact** (a link, a running thing, a transcript) and **the one-line story** you'd tell a friend about it.
 
+## The deliverable per tool: a runbook
+
+Beyond the shareable artifact, every tool you actually spend time on should leave behind a **runbook** in `labs/` — a short, reusable how-to distilled from your fumbling: setup/install, the commands or steps that actually worked, gotchas, and how you'd use it next time. The scratch pads and command logs you make while getting familiar are the *working notes*; the **runbook is the deliverable** you distil from them — the thing you can hand to a friend, a future you, or another assistant (Codex/CoWork). It's the same "give it away" principle: you learned the tool, so you write down how to give it away.
+
+Example: poking at **Ollama** starts as a log of initial commands — it ends as `labs/ollama_runbook.md`. Ollama earns real time here: local models are a core piece of building your own personal assistant, so this is one to go deep on, not skim.
+
 ## How to use this folder
 
 - `README.md` (this file) — the map: keep/skip audit, tool inventory, scorecard.
 - `day1.md` … `day7.md` — each day is a self-contained module: focus, why-it-matters-for-you, tools to set up, an 8-hour schedule, hands-on exercises with acceptance criteria, and a "done when" gate.
-- `labs/` — drop your own work here (scripts, notes, exported configs, scorecards). Self-contained so you can hand the whole folder to a Claude Code session later.
+- `labs/` — your actual work: scratch pads, command logs, exported configs, and a **runbook per tool** distilled from them. Self-contained so you can hand the whole folder to another assistant (or a friend) later.
 
 Work the days in order — they build on each other. Days 1–4 explore breadth (safe labs across the tool stack). Days 5–6 go deeper — build a *disposable* personal-agent to feel how a chassis, memory, skills, and decision-making fit together, then give it away. Day 7 consolidates. Check the boxes as you go.
 
@@ -45,6 +53,8 @@ git commit -m "Claude Code: scaffold narrow agent lab"
 ```
 
 When published to GitHub, the repository can be shared with anyone who wants to follow or reuse the fast-track. Abhi remains the coordinator and decides what gets committed.
+
+**Working with Claude CoWork specifically:** CoWork can read and edit files in this folder, but it *cannot run git from its sandbox* — the sandbox blocks writes to `.git` (it leaves a stale `.git/index.lock`). So the division is: **CoWork makes the file changes and hands over the exact commit command; Abhi or Codex runs the commit + push.** Codex, running in a real terminal with git auth, is the natural "git hands" for CoWork's edits. If a commit ever fails with a lock error, run `rm -f .git/index.lock` first.
 
 ---
 
